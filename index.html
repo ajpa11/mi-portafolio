@@ -36,11 +36,13 @@
         radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.14), transparent 35%),
         radial-gradient(circle at 85% 25%, rgba(59, 130, 246, 0.14), transparent 35%),
         radial-gradient(circle at 50% 85%, rgba(99, 102, 241, 0.10), transparent 45%);
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
     .glass {
       background: rgba(14, 11, 30, 0.72);
       backdrop-filter: blur(14px);
       border: 1px solid rgba(139, 92, 246, 0.22);
+      transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
     .card-glow {
       transition: all 0.3s ease;
@@ -55,14 +57,69 @@
       background-image: linear-gradient(to right, rgba(139, 92, 246, 0.05) 1px, transparent 1px),
                         linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
     }
+
+    /* ==================== MODO CLARO ==================== */
+    html.light body {
+      background-color: #F8FAFC;
+      color: #1E293B;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.10), transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(59, 130, 246, 0.10), transparent 35%),
+        radial-gradient(circle at 50% 85%, rgba(99, 102, 241, 0.07), transparent 45%);
+    }
+    html.light .grid-bg {
+      background-image: linear-gradient(to right, rgba(100, 116, 139, 0.08) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(100, 116, 139, 0.08) 1px, transparent 1px);
+    }
+    html.light .glass {
+      background: rgba(255, 255, 255, 0.85);
+      border-color: rgba(124, 58, 237, 0.18);
+      box-shadow: 0 10px 25px -12px rgba(15, 23, 42, 0.08);
+    }
+    html.light .card-glow:hover {
+      border-color: rgba(124, 58, 237, 0.5);
+      box-shadow: 0 16px 30px -10px rgba(124, 58, 237, 0.18);
+    }
+    html.light .text-white {
+      color: #0F172A !important;
+    }
+    html.light .text-slate-200,
+    html.light .text-slate-300 {
+      color: #334155 !important;
+    }
+    html.light .text-slate-400 {
+      color: #64748B !important;
+    }
+    html.light .text-violet-300,
+    html.light .text-violet-400 {
+      color: #6D28D9 !important;
+    }
+    html.light .text-blue-300,
+    html.light .text-blue-400 {
+      color: #1D4ED8 !important;
+    }
+    html.light .text-indigo-300 {
+      color: #4338CA !important;
+    }
+    html.light .text-purple-300 {
+      color: #7E22CE !important;
+    }
+    html.light .bg-white\/5 {
+      background-color: rgba(15, 23, 42, 0.05) !important;
+    }
+    html.light .text-violet-200,
+    html.light .text-blue-200,
+    html.light .text-indigo-200 {
+      color: #1E293B !important;
+    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-violet-500/30 selection:text-violet-200 grid-bg">
 
   <!-- Barra de navegación flotante -->
   <header class="fixed top-4 inset-x-0 z-50 px-4">
-    <nav class="max-w-5xl mx-auto glass rounded-2xl px-5 py-3 flex items-center justify-between shadow-2xl">
-      <a href="#inicio" class="font-mono font-semibold text-sm sm:text-base tracking-tight text-white flex items-center gap-2">
+    <nav class="max-w-5xl mx-auto glass rounded-2xl px-4 sm:px-5 py-3 flex items-center justify-between gap-2 shadow-2xl">
+      <a href="#inicio" class="font-mono font-semibold text-sm sm:text-base tracking-tight text-white flex items-center gap-2 shrink-0">
         <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-violet-500 to-blue-500 animate-pulse"></span>
         <span>Abrahan<span class="text-violet-400">.dev</span></span>
       </a>
@@ -74,11 +131,14 @@
         <a href="#setup" class="hover:text-violet-300 transition" data-i18n="nav_setup">#Setup</a>
       </div>
 
-      <div class="flex items-center gap-2.5">
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" aria-label="Cambiar tema" title="Cambiar entre modo claro y oscuro" class="font-mono text-xs px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-violet-500/20 border border-violet-500/30 text-violet-200 transition cursor-pointer">
+          ☀️
+        </button>
         <button id="langToggle" class="font-mono text-xs px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-violet-500/20 border border-violet-500/30 text-violet-200 transition cursor-pointer">
           EN
         </button>
-        <a href="Abrahan_Parra_CV.pdf" download="Abrahan_Parra_CV.pdf" class="text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white shadow-lg shadow-violet-600/25 transition">
+        <a href="Abrahan_Parra_CV.pdf" download="Abrahan_Parra_CV.pdf" class="text-xs sm:text-sm font-medium px-3 sm:px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white shadow-lg shadow-violet-600/25 transition whitespace-nowrap">
           <span data-i18n="btn_cv">Descargar CV</span>
         </a>
       </div>
@@ -334,6 +394,28 @@
 
   <script>
     let currentLang = 'es';
+
+    // Tema claro / oscuro con persistencia en localStorage
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('portfolio_theme');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        document.documentElement.classList.add('light');
+        themeToggle.textContent = '🌙';
+      } else {
+        document.documentElement.classList.remove('light');
+        themeToggle.textContent = '☀️';
+      }
+      localStorage.setItem('portfolio_theme', theme);
+    }
+
+    applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.documentElement.classList.contains('light');
+      applyTheme(isLight ? 'dark' : 'light');
+    });
 
     function copyEmail() {
       navigator.clipboard.writeText('abrahanparra95@gmail.com');
