@@ -127,8 +127,7 @@
       <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
         <a href="#proyectos" class="hover:text-violet-300 transition" data-i18n="nav_projects">Proyectos</a>
         <a href="#stack" class="hover:text-violet-300 transition" data-i18n="nav_stack">Habilidades</a>
-        <a href="#formacion" class="hover:text-violet-300 transition" data-i18n="nav_edu">Formación</a>
-        <a href="#setup" class="hover:text-violet-300 transition" data-i18n="nav_setup">#Setup</a>
+        <a href="#formacion" class="hover:text-violet-300 transition" data-i18n="nav_edu">Formación & #Setup</a>
       </div>
 
       <div class="flex items-center gap-2">
@@ -166,9 +165,6 @@
       </p>
 
       <div class="flex flex-wrap items-center gap-3 pt-1">
-        <a href="#proyectos" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white font-medium text-sm shadow-lg shadow-indigo-600/25 transition" data-i18n="hero_cta">
-          Ver Proyectos
-        </a>
         <button onclick="copyEmail()" class="px-4 py-2.5 rounded-xl glass hover:border-violet-400/50 text-slate-200 font-mono text-xs sm:text-sm flex items-center gap-2 transition cursor-pointer">
           <span id="emailText">abrahanparra95@gmail.com</span>
           <span id="copyBadge" class="text-[11px] px-1.5 py-0.5 rounded bg-violet-500/20 text-violet-300">Copiar</span>
@@ -210,7 +206,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-violet-500/15 text-violet-300 border border-violet-500/30">Full-Stack Web</span>
-              <span class="text-xs font-mono text-blue-300">115 Inmuebles</span>
+              <span class="text-xs font-mono text-blue-300" data-i18n="p1_badge">115 Inmuebles</span>
             </div>
             <h3 class="text-lg font-bold text-white" data-i18n="p1_title">Sistema de Gestión de Condominios (Condominio-App)</h3>
             <p class="text-sm text-slate-300 leading-relaxed" data-i18n="p1_desc">
@@ -232,8 +228,8 @@
         <article class="glass card-glow rounded-2xl p-6 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-blue-500/15 text-blue-300 border border-blue-500/30">Pasantía Temprana</span>
-              <span class="text-xs font-mono text-violet-300">2 Semestres</span>
+              <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-blue-500/15 text-blue-300 border border-blue-500/30" data-i18n="p2_tag">Pasantía Temprana</span>
+              <span class="text-xs font-mono text-violet-300" data-i18n="p2_badge">2 Semestres</span>
             </div>
             <h3 class="text-lg font-bold text-white" data-i18n="p2_title">Sistema Clínica Veterinaria — CLINIVET, C.A.</h3>
             <p class="text-sm text-slate-300 leading-relaxed" data-i18n="p2_desc">
@@ -244,7 +240,7 @@
             <span class="px-2 py-0.5 rounded bg-white/5 text-violet-200">PHP</span>
             <span class="px-2 py-0.5 rounded bg-white/5 text-blue-200">MySQL</span>
             <span class="px-2 py-0.5 rounded bg-white/5 text-indigo-200">HTML5 / CSS3</span>
-            <span class="px-2 py-0.5 rounded bg-white/5 text-slate-300">Análisis SQL</span>
+            <span class="px-2 py-0.5 rounded bg-white/5 text-slate-300" data-i18n="p2_sql">Análisis SQL</span>
           </div>
         </article>
 
@@ -252,7 +248,7 @@
         <article class="glass card-glow rounded-2xl p-6 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">Gestión Operativa</span>
+              <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-indigo-500/15 text-indigo-300 border border-indigo-500/30" data-i18n="p3_tag">Gestión Operativa</span>
               <span class="text-xs font-mono text-blue-300">Laravel</span>
             </div>
             <h3 class="text-lg font-bold text-white" data-i18n="p3_title">Sistema para Empresa de Servicios Audiovisuales</h3>
@@ -270,7 +266,7 @@
       </div>
     </section>
 
-    <!-- STACK TÉCNICO -->
+    <!-- STACK TÉCNICO + FORMACIÓN Y ENTORNO -->
     <section id="stack" class="space-y-8">
       <div>
         <p class="font-mono text-xs text-blue-400 uppercase tracking-wider" data-i18n="stack_sub">Herramientas & Competencias</p>
@@ -303,8 +299,8 @@
           <ul class="space-y-2 text-sm text-slate-300">
             <li>• MySQL</li>
             <li>• SQLite</li>
-            <li>• Diseño Relacional</li>
-            <li>• Consumo/Diseño APIs REST</li>
+            <li data-i18n="st_db_rel">• Diseño Relacional</li>
+            <li data-i18n="st_db_api">• Consumo/Diseño APIs REST</li>
           </ul>
         </div>
 
@@ -312,76 +308,66 @@
           <h3 class="font-mono text-sm font-semibold text-purple-300" data-i18n="st_other">Soporte & Flujo</h3>
           <ul class="space-y-2 text-sm text-slate-300">
             <li>• Git & GitHub</li>
-            <li>• Flujos con IA (Claude Code)</li>
-            <li>• Mantenimiento de PC</li>
-            <li>• Levantamiento de requerimientos</li>
+            <li data-i18n="st_ai">• Flujos con IA (Claude Code)</li>
+            <li data-i18n="st_pc">• Mantenimiento de PC</li>
+            <li data-i18n="st_req">• Levantamiento de requerimientos</li>
           </ul>
         </div>
       </div>
-    </section>
 
-    <!-- EDUCACIÓN Y CERTIFICACIONES -->
-    <section id="formacion" class="grid md:grid-cols-2 gap-8">
-      <div class="glass rounded-2xl p-6 space-y-5">
-        <h2 class="text-xl font-bold text-white flex items-center gap-2">
-          <span class="text-violet-400">◈</span>
-          <span data-i18n="edu_title">Educación Académica</span>
-        </h2>
-        <div class="space-y-4 border-l-2 border-violet-500/40 pl-4">
-          <div>
-            <span class="text-xs font-mono text-violet-300" data-i18n="edu_status">En curso</span>
-            <h3 class="font-semibold text-white">T.S.U. en Informática</h3>
-            <p class="text-sm text-slate-400">IUJO Barquisimeto • Estado Lara</p>
-          </div>
-          <div>
-            <span class="text-xs font-mono text-slate-400">2016</span>
-            <h3 class="font-semibold text-white">Bachiller en Ciencias</h3>
-            <p class="text-sm text-slate-400">U.E. Colegio Curimagua</p>
+      <!-- DOS CONTENEDORES UNIFICADOS: FORMACIÓN/CERTIFICACIONES + ENTORNO (#SETUP) -->
+      <div id="formacion" class="grid md:grid-cols-2 gap-6 pt-2">
+        <!-- Contenedor 1: Educación & Certificaciones -->
+        <div class="glass rounded-2xl p-6 space-y-5 flex flex-col justify-between">
+          <div class="space-y-4">
+            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+              <span class="text-violet-400">◈</span>
+              <span data-i18n="edu_cert_title">Formación & Certificaciones</span>
+            </h3>
+
+            <div class="border-l-2 border-violet-500/40 pl-4">
+              <span class="text-xs font-mono text-violet-300" data-i18n="edu_status">En curso</span>
+              <h4 class="font-semibold text-white text-sm" data-i18n="edu_degree">T.S.U. en Informática</h4>
+              <p class="text-xs text-slate-400">IUJO Barquisimeto • Estado Lara</p>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-300 pt-1">
+              <li>
+                <strong class="text-white">Google AI Essentials</strong> <span class="text-xs font-mono text-blue-300" data-i18n="cert_google_date">(Dic. 2026)</span>
+                <p class="text-xs text-slate-400" data-i18n="cert_google_desc">Especialización de 5 cursos: Prompting, Productividad e IA Responsable.</p>
+              </li>
+              <li>
+                <strong class="text-white">Claude Academy</strong> <span class="text-xs font-mono text-violet-300" data-i18n="cert_claude_date">(Nov. 2026)</span>
+                <p class="text-xs text-slate-400">Claude Code 101 & Claude Code in Action.</p>
+              </li>
+              <li>
+                <strong class="text-white">Platzi</strong>
+                <p class="text-xs text-slate-400" data-i18n="cert_platzi_desc">Fundamentos de SQL, PHP Práctico, Introducción a Laravel, APIs REST con PHP e Inglés para Developers.</p>
+              </li>
+              <li>
+                <strong class="text-white">UPEL - IPB (2018) & Organización SIDEP (2017)</strong>
+                <p class="text-xs text-slate-400" data-i18n="cert_other_desc">Curso de Inglés y Reparación/Mantenimiento de PC.</p>
+              </li>
+            </ul>
           </div>
         </div>
-      </div>
 
-      <div class="glass rounded-2xl p-6 space-y-5">
-        <h2 class="text-xl font-bold text-white flex items-center gap-2">
-          <span class="text-blue-400">◈</span>
-          <span data-i18n="cert_title">Certificaciones & Formación Adicional</span>
-        </h2>
-        <ul class="space-y-3 text-sm text-slate-300">
-          <li>
-            <strong class="text-white">Google AI Essentials</strong> <span class="text-xs font-mono text-blue-300">(Dic. 2026)</span>
-            <p class="text-xs text-slate-400">Especialización de 5 cursos: Prompting, Productividad e IA Responsable.</p>
-          </li>
-          <li>
-            <strong class="text-white">Claude Academy</strong> <span class="text-xs font-mono text-violet-300">(Nov. 2026)</span>
-            <p class="text-xs text-slate-400">Claude Code 101 & Claude Code in Action.</p>
-          </li>
-          <li>
-            <strong class="text-white">Platzi</strong>
-            <p class="text-xs text-slate-400">Fundamentos de SQL, PHP Práctico, Introducción a Laravel, APIs REST con PHP e Inglés para Developers.</p>
-          </li>
-          <li>
-            <strong class="text-white">UPEL - IPB (2018) & Organización SIDEP (2017)</strong>
-            <p class="text-xs text-slate-400">Curso de Inglés y Reparación/Mantenimiento de PC.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
+        <!-- Contenedor 2: Entorno & Flujo de Trabajo (#Setup) -->
+        <div id="setup" class="glass rounded-2xl p-6 space-y-5 flex flex-col justify-between border border-blue-500/20">
+          <div class="space-y-3">
+            <span class="font-mono text-xs text-violet-400">#setup & #workflow</span>
+            <h3 class="text-lg font-bold text-white" data-i18n="setup_title">Cómo trabajo y mi entorno diario</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="setup_desc">
+              Combino desarrollo backend estructurado en <strong class="text-white">VS Code</strong> con control de versiones en <strong class="text-white">Git/GitHub</strong> y herramientas modernas asistidas por IA (<strong class="text-white">Claude Code</strong>) para acelerar pruebas, documentación y refactorización sin perder calidad en la arquitectura de datos.
+            </p>
+          </div>
 
-    <!-- SETUP & ENFOQUE DE TRABAJO -->
-    <section id="setup" class="glass rounded-2xl p-6 sm:p-8 border border-blue-500/25">
-      <div class="grid md:grid-cols-12 gap-6 items-center">
-        <div class="md:col-span-8 space-y-3">
-          <span class="font-mono text-xs text-violet-400">#setup & #workflow</span>
-          <h2 class="text-2xl font-bold text-white" data-i18n="setup_title">Cómo trabajo y mi entorno diario</h2>
-          <p class="text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="setup_desc">
-            Combino desarrollo backend estructurado en <strong class="text-white">VS Code</strong> con control de versiones en <strong class="text-white">Git/GitHub</strong> y herramientas modernas asistidas por IA (<strong class="text-white">Claude Code</strong>) para acelerar pruebas, documentación y refactorización sin perder calidad en la arquitectura de datos.
-          </p>
-        </div>
-        <div class="md:col-span-4 glass rounded-xl p-4 font-mono text-xs space-y-2 text-slate-300">
-          <div class="flex justify-between"><span class="text-slate-400">Editor:</span><span>VS Code</span></div>
-          <div class="flex justify-between"><span class="text-slate-400">Control:</span><span>Git / GitHub</span></div>
-          <div class="flex justify-between"><span class="text-slate-400">IA Workflow:</span><span>Claude Code CLI</span></div>
-          <div class="flex justify-between"><span class="text-slate-400">Tel:</span><span>+58 414-425-0977</span></div>
+          <div class="glass rounded-xl p-4 font-mono text-xs space-y-2.5 text-slate-300">
+            <div class="flex justify-between"><span class="text-slate-400" data-i18n="setup_ed_label">Editor:</span><span>VS Code</span></div>
+            <div class="flex justify-between"><span class="text-slate-400" data-i18n="setup_git_label">Control:</span><span>Git / GitHub</span></div>
+            <div class="flex justify-between"><span class="text-slate-400" data-i18n="setup_ai_label">Flujo IA:</span><span>Claude Code CLI</span></div>
+            <div class="flex justify-between"><span class="text-slate-400" data-i18n="setup_tel_label">Tel:</span><span>+58 414-425-0977</span></div>
+          </div>
         </div>
       </div>
     </section>
@@ -430,12 +416,10 @@
       es: {
         nav_projects: "Proyectos",
         nav_stack: "Habilidades",
-        nav_edu: "Formación",
-        nav_setup: "#Setup",
+        nav_edu: "Formación & #Setup",
         btn_cv: "Descargar CV",
         hero_badge: "Disponible para desarrollo & pasantías • Barquisimeto, VE",
         hero_desc: 'Estudiante de T.S.U. en Informática con experiencia práctica en desarrollo de aplicaciones web con <strong class="text-white">PHP y Laravel</strong>, diseño de bases de datos relacionales (<strong class="text-white">MySQL / SQLite</strong>) y levantamiento de requerimientos orientado a resolver procesos operativos reales.',
-        hero_cta: "Ver Proyectos",
         card_loc_label: "UBICACIÓN",
         card_loc_val: "Barquisimeto / Cabudare, Lara",
         card_focus_label: "ENFOQUE",
@@ -444,10 +428,15 @@
         proj_sub: "Experiencia Práctica & Desarrollo",
         proj_title: "Proyectos Destacados",
         proj_hint: "Arquitectura • Bases de Datos • Flujos Reales",
+        p1_badge: "115 Inmuebles",
         p1_title: "Sistema de Gestión de Condominios (Condominio-App)",
         p1_desc: "Aplicación web para administrar 115 propiedades residenciales: control de inmuebles, propietarios, gastos mensuales, registro de pagos y emisión automática de recibos.",
+        p2_tag: "Pasantía Temprana",
+        p2_badge: "2 Semestres",
         p2_title: "Sistema Clínica Veterinaria — CLINIVET, C.A.",
         p2_desc: "Levantamiento de requerimientos mediante entrevistas en sitio, modelado de base de datos relacional y desarrollo de prototipo web funcional para procesos clínicos y administrativos.",
+        p2_sql: "Análisis SQL",
+        p3_tag: "Gestión Operativa",
         p3_title: "Sistema para Empresa de Servicios Audiovisuales",
         p3_desc: "Desarrollo web partiendo del análisis de flujos operativos y requerimientos administrativos para optimizar la planificación, control y seguimiento de servicios.",
         stack_sub: "Herramientas & Competencias",
@@ -455,22 +444,34 @@
         st_lang: "Lenguajes",
         st_fw: "Frameworks & UI",
         st_db: "Datos & Backend",
+        st_db_rel: "• Diseño Relacional",
+        st_db_api: "• Consumo/Diseño APIs REST",
         st_other: "Soporte & Flujo",
-        edu_title: "Educación Académica",
+        st_ai: "• Flujos con IA (Claude Code)",
+        st_pc: "• Mantenimiento de PC",
+        st_req: "• Levantamiento de requerimientos",
+        edu_cert_title: "Formación & Certificaciones",
         edu_status: "En curso",
-        cert_title: "Certificaciones & Formación Adicional",
+        edu_degree: "T.S.U. en Informática",
+        cert_google_date: "(Dic. 2026)",
+        cert_google_desc: "Especialización de 5 cursos: Prompting, Productividad e IA Responsable.",
+        cert_claude_date: "(Nov. 2026)",
+        cert_platzi_desc: "Fundamentos de SQL, PHP Práctico, Introducción a Laravel, APIs REST con PHP e Inglés para Developers.",
+        cert_other_desc: "Curso de Inglés y Reparación/Mantenimiento de PC.",
         setup_title: "Cómo trabajo y mi entorno diario",
-        setup_desc: 'Combino desarrollo backend estructurado en <strong class="text-white">VS Code</strong> con control de versiones en <strong class="text-white">Git/GitHub</strong> y herramientas modernas asistidas por IA (<strong class="text-white">Claude Code</strong>) para acelerar pruebas, documentación y refactorización sin perder calidad en la arquitectura de datos.'
+        setup_desc: 'Combino desarrollo backend estructurado en <strong class="text-white">VS Code</strong> con control de versiones en <strong class="text-white">Git/GitHub</strong> y herramientas modernas asistidas por IA (<strong class="text-white">Claude Code</strong>) para acelerar pruebas, documentación y refactorización sin perder calidad en la arquitectura de datos.',
+        setup_ed_label: "Editor:",
+        setup_git_label: "Control:",
+        setup_ai_label: "Flujo IA:",
+        setup_tel_label: "Tel:"
       },
       en: {
         nav_projects: "Projects",
         nav_stack: "Skills",
-        nav_edu: "Education",
-        nav_setup: "#Setup",
+        nav_edu: "Education & #Setup",
         btn_cv: "Download CV",
         hero_badge: "Available for dev & internships • Barquisimeto, VE",
         hero_desc: 'Computer Science (T.S.U.) student with hands-on experience building web applications with <strong class="text-white">PHP & Laravel</strong>, relational database design (<strong class="text-white">MySQL / SQLite</strong>), and requirements gathering to solve real operational workflows.',
-        hero_cta: "View Projects",
         card_loc_label: "LOCATION",
         card_loc_val: "Barquisimeto / Cabudare, Lara",
         card_focus_label: "FOCUS",
@@ -479,10 +480,15 @@
         proj_sub: "Hands-on Experience & Development",
         proj_title: "Featured Projects",
         proj_hint: "Architecture • Databases • Real Workflows",
+        p1_badge: "115 Properties",
         p1_title: "Condominium Management System (Condominio-App)",
         p1_desc: "Web application built to manage 115 residential units: tracking properties, owners, monthly expenses, payment logs, and automated receipt generation.",
+        p2_tag: "Early Internship",
+        p2_badge: "2 Semesters",
         p2_title: "Veterinary Clinic System — CLINIVET, C.A.",
         p2_desc: "On-site requirements gathering via stakeholder interviews, relational database modeling, and functional web prototype for clinical and administrative operations.",
+        p2_sql: "SQL Analysis",
+        p3_tag: "Operations Management",
         p3_title: "Audiovisual Services Management System",
         p3_desc: "Web application built from operational workflow analysis and administrative requirements to streamline service scheduling, tracking, and control.",
         stack_sub: "Tools & Competencies",
@@ -490,12 +496,26 @@
         st_lang: "Languages",
         st_fw: "Frameworks & UI",
         st_db: "Data & Backend",
+        st_db_rel: "• Relational DB Design",
+        st_db_api: "• REST API Design & Integration",
         st_other: "Support & Workflow",
-        edu_title: "Academic Education",
+        st_ai: "• AI Workflows (Claude Code)",
+        st_pc: "• PC Hardware Maintenance",
+        st_req: "• Requirements Gathering",
+        edu_cert_title: "Education & Certifications",
         edu_status: "In Progress",
-        cert_title: "Certifications & Additional Training",
+        edu_degree: "Associate Degree (T.S.U.) in Computer Science",
+        cert_google_date: "(Dec. 2026)",
+        cert_google_desc: "5-course specialization: Prompting, Productivity & Responsible AI.",
+        cert_claude_date: "(Nov. 2026)",
+        cert_platzi_desc: "SQL & Database Fundamentals, Practical PHP, Intro to Laravel, REST APIs with PHP & English for Developers.",
+        cert_other_desc: "English Course & PC Repair/Maintenance.",
         setup_title: "How I work & daily environment",
-        setup_desc: 'I combine structured backend development in <strong class="text-white">VS Code</strong> with <strong class="text-white">Git/GitHub</strong> version control and modern AI-assisted workflows (<strong class="text-white">Claude Code</strong>) to speed up testing, documentation, and refactoring while maintaining clean data architecture.'
+        setup_desc: 'I combine structured backend development in <strong class="text-white">VS Code</strong> with <strong class="text-white">Git/GitHub</strong> version control and modern AI-assisted workflows (<strong class="text-white">Claude Code</strong>) to speed up testing, documentation, and refactoring while maintaining clean data architecture.',
+        setup_ed_label: "Editor:",
+        setup_git_label: "Version Control:",
+        setup_ai_label: "AI Workflow:",
+        setup_tel_label: "Phone:"
       }
     };
 
